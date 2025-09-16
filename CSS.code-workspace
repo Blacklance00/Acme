@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "CSS"
+		},
+		{
+			"path": "img"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "CSS"
+	}
+}
